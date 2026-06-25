@@ -1,0 +1,6 @@
+pages\ProductsPage.class
+Saucedemo.class
+DemoE2E.class
+pages\LoginPage.class
+tests\BaseTest.class
+tests\LoginTest.class
